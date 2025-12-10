@@ -1,0 +1,11 @@
+{
+  "balance": 10000,
+  "portfolio": [
+    {
+      "symbol": "AAPL",
+      "quantity": 10,
+      "avgPrice": 150
+    }
+  ],
+  "transactions": []
+}
