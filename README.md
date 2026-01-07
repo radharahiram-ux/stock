@@ -8,7 +8,7 @@ Your Stock Trading Application has been **completely redesigned** with a beautif
 
 ## 🎨 WHAT'S NEW
 
-### **Login Page - Completely Redesigned**
+## **Login Page - Completely Redesigned**
 ```
 ✨ Vibrant gradient background (indigo → purple → pink)
 ✨ Animated floating blobs (cyan, pink, purple)
